@@ -143,7 +143,7 @@
     },
     "python": "synthetic",
     "platform": "synthetic",
-    "core_version": "0.1.1"
+    "core_version": "0.2.0"
   },
   "license": "CC-BY-4.0",
   "rights_affirmed": true,
@@ -542,7 +542,7 @@
     {
       "alg": "Ed25519",
       "kid": "JJdiTUjDxOdGPEUxDG7iofB6pXrYDw9x3jGC_j6-djc",
-      "sig": "8a4hPsPuLM20mUECUfKiRaNS4UPDQxAKkh0rlT2sATyo5HJRfEZsZ56_IRD2dueKdflPpInjWcGw8ROKMzaDDQ"
+      "sig": "yg2_hm6iJQfmyOCafSXQ2yIS5_bdIFkQ7ixUWBWim0iXK6NKMvvDrr2j4FwFtHlNgtTlYRJqR6fgH2Yw6c7DBQ"
     }
   ]
 }

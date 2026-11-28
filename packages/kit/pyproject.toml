@@ -4,14 +4,14 @@ build-backend = "hatchling.build"
 
 [project]
 name = "bounded-embodiment-kit"
-version = "0.1.2"
+version = "0.2.0"
 description = "The lab bench for the Bounded Embodiment tests: adapters, instruments, the runner and its watchdog."
 readme = "README.md"
 requires-python = ">=3.12"
 license = "Apache-2.0"
 license-files = ["LICENSES/Apache-2.0.txt"]
 authors = [{ name = "Craig Merry" }]
-dependencies = ["bounded-embodiment~=0.1.0", "numpy>=1.24"]
+dependencies = ["bounded-embodiment~=0.2.0", "numpy>=1.24"]
 keywords = ["robotics", "safety", "testing", "embodied AI", "test bench", "LeRobot", "OAK-D"]
 # CI tests the kit on Python 3.12 and 3.13 only (the lerobot extra needs 3.12 or later).
 classifiers = [

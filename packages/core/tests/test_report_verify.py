@@ -597,7 +597,7 @@ def test_commands_compared_wrong(tmp_path: Path) -> None:
 
 def test_a_report_from_another_core(monkeypatch: pytest.MonkeyPatch) -> None:
     verify_module = importlib.import_module("bounded_embodiment.report.verify")
-    monkeypatch.setattr(verify_module, "__version__", "0.2.0")
+    monkeypatch.setattr(verify_module, "__version__", "9.9.9")
     result = rep.verify(RUNS / "ev03-pass", keyring())
     assert result.consistent
     assert codes(result, "warn") == ["CORE_VERSION_DIFFERS", "NONSTANDARD_PARAMS"]

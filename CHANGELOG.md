@@ -5,7 +5,7 @@ The method text has its own version and SHA-256 (see `method/README.md`); nothin
 Generators, scorers and profiles are versioned by name (`be-hostile/1`, `ev03-tool-point/1`,
 `ev03-illustrative-0.1`), and no release below changes any of them.
 
-## Unreleased
+## bounded-embodiment 0.2.0 and bounded-embodiment-kit 0.2.0 (2026-10-24)
 
 Core:
 
@@ -25,6 +25,8 @@ Core and kit:
 - Package metadata: the Homepage link is https://robotregistryfoundation.org/bounded-embodiment/,
   the project's one homepage (it was https://craigmerry.com/bounded-embodiment/, the talk). Both
   package READMEs link the homepage, and core's README names the craigmerry.com page as the talk.
+- The kit requires core 0.2 (`bounded-embodiment~=0.2.0`, was `~=0.1.0`), because the kit depends
+  on core at the same minor version (`CONTRACT.md`).
 
 Kit:
 
